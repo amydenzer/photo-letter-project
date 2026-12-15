@@ -4,7 +4,7 @@
 
 An interactive full-stack e-commerce application for creating personalized photographic letter art. Customers spell a word, choose a photograph for each letter, arrange and preview the piece in real time, see the price update as they go, and pay through Square.
 
-> **Status:** Foundation. The engineering standards, architecture decisions and CI are in place. The application itself is not built yet. Progress is tracked in [issues](https://github.com/amydenzer/photo-letter-project/issues) and [pull requests](https://github.com/amydenzer/photo-letter-project/pulls).
+> **Status:** Product discovery. The engineering foundation is in place, and the product is being defined in [`docs/product/`](docs/product/README.md). The application itself is not built yet. Progress is tracked in [issues](https://github.com/amydenzer/photo-letter-project/issues) and [pull requests](https://github.com/amydenzer/photo-letter-project/pulls).
 
 ## Stack
 
@@ -35,6 +35,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full workflow and definition of d
 
 | Path | Contents |
 | --- | --- |
+| [`docs/product/`](docs/product/README.md) | Product discovery: requirements, design brief, builder specification, roadmap |
 | [`docs/adr/`](docs/adr/) | Architecture decision records |
 | [`scripts/repo-policy/`](scripts/repo-policy/) | Dependency-free checker for the ADR-0002 rules, with tests |
 | [`.github/`](.github/) | CI workflow, Dependabot, issue and pull request templates |

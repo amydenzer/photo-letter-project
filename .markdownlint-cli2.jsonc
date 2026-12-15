@@ -16,6 +16,9 @@
     "node_modules/**",
     // Vendored by the CYC installer; owned and linted upstream.
     ".cyc/engine/**",
-    ".claude/skills/cyc/**"
+    ".claude/skills/cyc/**",
+    // Local, git-ignored CYC state (reply drafts, run records).
+    ".cyc/runtime/**",
+    ".cyc/runs/**"
   ]
 }
