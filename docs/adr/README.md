@@ -20,3 +20,4 @@ An ADR is worth writing when a decision:
 | ADR | Title | Status |
 | --- | --- | --- |
 | [0001](0001-application-stack.md) | Application stack | Accepted |
+| [0002](0002-credentials-and-photograph-handling.md) | Credentials and photograph handling | Accepted |
