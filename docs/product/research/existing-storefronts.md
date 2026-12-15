@@ -31,7 +31,7 @@ The only instruction found: choose the size word, then "click purchase everythin
 
 | Observation | Effect on a customer | How the new product addresses it |
 | --- | --- | --- |
-| Price and size aren't visible up front | Uncertainty, and leaving to ask | Live price and a dimensioned preview at every step ([FR-12](../product-requirements.md#pricing), [FR-11](../product-requirements.md#preview)) |
+| Price and size aren't visible up front | Uncertainty, and leaving to ask | Live price and a dimensioned preview at every step ([FR-12](../product-requirements.md#products-and-pricing), [FR-11](../product-requirements.md#preview)) |
 | Customers must work out which photo matches which letter | Effort, and errors in the order | The builder shows only valid photos for each letter ([FR-02](../product-requirements.md#composition)) |
 | No way to see the finished word before buying | Low confidence for a personal, often gift purchase | A real-time preview of the complete artwork ([FR-11](../product-requirements.md#preview)) |
 | Opaque gallery names and empty galleries | The catalog feels unfinished | Human-readable themes, and only published photos are shown ([photography management](../photography-management.md)) |
