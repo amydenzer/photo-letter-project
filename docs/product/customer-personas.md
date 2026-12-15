@@ -6,12 +6,12 @@ These are **proto-personas**: hypotheses built from the owner's brief and the ex
 
 **Situation:** Buying for someone else's milestone: a new baby, a wedding, a graduation, a retirement. Often buying close to a deadline.
 
-#### Goals
+### Goals
 
 - Give something personal that clearly took thought.
 - Be confident it will look good and arrive on time.
 
-#### Frustrations
+### Frustrations
 
 - Can't picture the finished piece before paying.
 - Worries about spelling the name wrong or choosing the "wrong" photos.
@@ -25,12 +25,12 @@ These are **proto-personas**: hypotheses built from the owner's brief and the ex
 
 **Situation:** Decorating their own home with a family name, "HOME", "GATHER", or a place name. Visual and detail-oriented, takes their time, and may return several times before buying.
 
-#### Goals
+### Goals
 
 - Shape every letter to match their style and room.
 - Compare themes: all rustic, all coastal, or a deliberate mix.
 
-#### Frustrations
+### Frustrations
 
 - Not enough choice, or no way to see everything available for a letter.
 - Losing work in progress.
