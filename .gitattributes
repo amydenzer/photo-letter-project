@@ -1,0 +1,10 @@
+# Normalize line endings for text files.
+* text=auto eol=lf
+
+# Third-party code managed by the CYC installer. Keep it out of GitHub's
+# language statistics and collapse it in diffs.
+.cyc/engine/** linguist-vendored
+.cyc/engine/** linguist-generated
+.claude/skills/cyc/** linguist-vendored
+.claude/skills/cyc/** linguist-generated
+.cyc/install-manifest.json linguist-generated

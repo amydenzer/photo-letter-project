@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "verification": {
+    "commands": [
+      {
+        "id": "repo-policy-tests",
+        "command": "node",
+        "args": ["--test", "scripts/repo-policy"],
+        "timeoutMs": 60000
+      },
+      {
+        "id": "repo-policy-check",
+        "command": "node",
+        "args": ["scripts/repo-policy/check.mjs"],
+        "timeoutMs": 60000
+      }
+    ]
+  },
+  "limits": {
+    "maxAttempts": 3,
+    "maxNoProgress": 2
+  }
+}

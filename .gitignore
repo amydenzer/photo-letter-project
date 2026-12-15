@@ -155,3 +155,59 @@ vite.config.ts.timestamp-*
 .nx/cache
 .nx/workspace-data
 .nx/migrate-runs
+
+# ---------------------------------------------------------------------------
+# Photo Letter Project additions
+# ---------------------------------------------------------------------------
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+*.swp
+
+# Local environment overrides (.env.* is already ignored above; listed for clarity)
+.env.local
+
+# Supabase CLI local state
+supabase/.branches/
+supabase/.temp/
+
+# Playwright output
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# Photographs: originals and customer uploads never enter git.
+# See docs/adr/0002-credentials-and-photograph-handling.md. CI also checks this.
+/photos/
+/uploads/
+/originals/
+/print-files/
+# Camera RAW, editing and high-resolution master formats
+*.[Cc][Rr]2
+*.[Cc][Rr]3
+*.[Nn][Ee][Ff]
+*.[Aa][Rr][Ww]
+*.[Dd][Nn][Gg]
+*.[Rr][Aa][Ff]
+*.[Oo][Rr][Ff]
+*.[Rr][Ww]2
+*.[Tt][Ii][Ff]
+*.[Tt][Ii][Ff][Ff]
+*.[Hh][Ee][Ii][Cc]
+*.[Hh][Ee][Ii][Ff]
+*.[Pp][Ss][Dd]
+*.[Pp][Ss][Bb]
+*.[Xx][Mm][Pp]
+
+# CYC Stack local state. .cyc/.gitignore (managed by the installer) covers
+# runtime/ and runs/; queues hold the same kind of per-session controller state.
+.cyc/runtime/
+.cyc/runs/
+.cyc/queues/
+
+# Claude Code personal settings and notes
+.claude/settings.local.json
+CLAUDE.local.md
