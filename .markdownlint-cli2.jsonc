@@ -1,0 +1,21 @@
+{
+  // Documentation style. Rules: https://github.com/DavidAnson/markdownlint
+  "config": {
+    "default": true,
+    // Prose is wrapped by the editor, not by hand; tables and links run long.
+    "MD013": false,
+    // Repeated headings are fine in different sections (for example "Open questions").
+    "MD024": { "siblings_only": true },
+    // GitHub templates and centered README headers use inline HTML.
+    "MD033": { "allowed_elements": ["a", "br", "details", "summary", "p", "picture", "source", "img", "div"] },
+    // Template files start with an HTML comment, not a heading.
+    "MD041": false
+  },
+  "globs": ["**/*.md"],
+  "ignores": [
+    "node_modules/**",
+    // Vendored by the CYC installer; owned and linted upstream.
+    ".cyc/engine/**",
+    ".claude/skills/cyc/**"
+  ]
+}
