@@ -201,3 +201,13 @@ playwright/.cache/
 *.[Pp][Ss][Dd]
 *.[Pp][Ss][Bb]
 *.[Xx][Mm][Pp]
+
+# CYC Stack local state. .cyc/.gitignore (managed by the installer) covers
+# runtime/ and runs/; queues hold the same kind of per-session controller state.
+.cyc/runtime/
+.cyc/runs/
+.cyc/queues/
+
+# Claude Code personal settings and notes
+.claude/settings.local.json
+CLAUDE.local.md

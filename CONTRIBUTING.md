@@ -82,5 +82,7 @@ CI runs the following on every pull request. They will grow when the application
 This project uses [CYC Stack](https://github.com/TheDThompsonDev/cyc-stack) with Claude Code. CYC guides an assistant through Scout → Build → Verify → Deliver, runs the checks configured in [`.cyc/config.json`](.cyc/config.json), and records the evidence.
 
 - The vendored engine lives in `.cyc/engine/` and is managed by the installer. Don't edit it by hand. Update with `npx cyc-stack@<version> init --dry-run`, review the changes, then run without `--dry-run`.
-- Per-run data (`.cyc/runtime/`, `.cyc/runs/`) stays local and is ignored by git.
+- Per-run data (`.cyc/runtime/`, `.cyc/runs/`, `.cyc/queues/`) stays local and is ignored by git, as are Claude Code's personal files (`.claude/settings.local.json`, `CLAUDE.local.md`).
+- Project knowledge that CYC retains in `docs/context/` is committed and **public**. It may describe code, decisions and verified behavior. It must never contain credentials, customer data, photographs, supplier pricing or other private business information. Keep those in the private stores described in ADR-0002.
+- The Claude Code hooks in `.claude/settings.json` run `node` on each prompt and when a response ends. Read [`scripts/claude-hooks/cyc.mjs`](scripts/claude-hooks/cyc.mjs) before trusting this folder in Claude Code. You can inspect active hooks with `/hooks`.
 - AI-assisted changes follow the same rules as any other change: issues, small commits, pull requests and human review before merging.
